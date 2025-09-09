@@ -1,0 +1,7 @@
+name : My firsat github action file
+on : Push  
+
+jobs:
+ build:
+   run-on: ubuntu-latest
+   
